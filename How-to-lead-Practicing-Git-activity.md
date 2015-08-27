@@ -1,0 +1,1 @@
+**How to lead Practicing Git activity**
