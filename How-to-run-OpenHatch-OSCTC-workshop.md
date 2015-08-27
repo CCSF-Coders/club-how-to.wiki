@@ -1,0 +1,1 @@
+**How to run OpenHatch "Open Source Comes to Campus" (OSCTC) workshop**
