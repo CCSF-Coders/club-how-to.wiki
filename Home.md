@@ -17,7 +17,7 @@ This is just a collection of guides with what we've learned from past experience
   * Meetings:
     * [How to run Peer Advising](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-Peer-Advising)
     * [How to run Unity Day](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-Unity-Day)
-    * [How to run Technical Interview/Resume workshop](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-Technical-Interview-Resume-workshop)
+    * [How to run Technical Interview/Resume workshop](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-the-Technical-Interview-Resume-workshop)
   * Workshops:
     * [How to run OpenHatch "Open Source Comes to Campus" workshop](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-OpenHatch-OSCTC-workshop)
   * Activities:
