@@ -59,6 +59,6 @@ a.k.a. Getting Officially Recognized by Student Activities
   * The Club Representative must then present the club’s current mission statement to the AS Council
     * the AS Council will then vote on approval and allocate funds to the club.
 
-###Congrats you are now a club
+###Congrats you are now a club!
 
 
