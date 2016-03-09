@@ -6,11 +6,11 @@ a.k.a. Getting Officially Recognized by Student Activities
 
 
 1. **Complete Hard Copy Club Packet**
-  * Signature Card
+  1. Signature Card
     * Treasurer & Advisor complete
-  * Cash Advance Form
+  2. Cash Advance Form
     * Treasurer & Advisor complete
-  * Club Advisor Contract
+  3. Club Advisor Contract
     * Advisor completes
 2. **Complete E-Packet**
   * Some things you will need:
@@ -29,6 +29,8 @@ a.k.a. Getting Officially Recognized by Student Activities
         * Email
     * Decided meeting date, time, and location
     * Anticipated Club Events
+  * After obtaining **all** of the above:
+    * [fill out the "Club Recognition Form"](http://www.ccsf.edu/en/student-services/student-activities/icc/crf.html)
 3. **Complete Officer Training**
     * All club officers must be:
       * enrolled in a minimum of 6 units and maintain a 2.0 GPA throughout the semester     
@@ -60,5 +62,4 @@ a.k.a. Getting Officially Recognized by Student Activities
     * the AS Council will then vote on approval and allocate funds to the club.
 
 ###Congrats you are now a club!
-
 
