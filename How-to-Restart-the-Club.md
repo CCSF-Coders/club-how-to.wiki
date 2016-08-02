@@ -1,6 +1,7 @@
 #How to restart the club every semester
 a.k.a. Getting Officially Recognized by Student Activities
 
+### The definitive instructions are on the [ICC website](http://www.ccsf.edu/icc), so remember to double-check that the instructions below are still correct, and to update them if anything has changed.
 
 **Pro Tip**: complete club recognition paperwork for next semester at the end of current semester, using information from club members who know they’ll be returning for next semester.  Also, get people committed to being officers for the following semester by the end of the current semester too.  You can finish up club recognition paperwork at the Peer Advising sessions, but really in trouble if no officers before semester starts.
 
