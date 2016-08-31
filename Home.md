@@ -13,7 +13,7 @@ This is just a collection of guides with what we've learned from past experience
     * [How to be the Inter-Club Council (ICC) representative](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-the-ICC-rep)
     * Additional positions:
       * ???
-    * [How to Publicize Events](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-publicize-events-at-CCSF)
+    * [How to publicize events](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-publicize-events-at-CCSF)
 * Specific Meetings/Workshops How-Tos:
   * Meetings:
     * [How to run Peer Advising](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-Peer-Advising)
