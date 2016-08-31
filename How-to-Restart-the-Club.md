@@ -50,11 +50,8 @@ a.k.a. Getting Officially Recognized by Student Activities
         * CC: coders@mail.ccsf.edu
         * Subject: Completed Returning Club Officer Training for student club CCSF Coders
 4. **Have faculty advisor complete online advisor training**
-  * [read this PDF](http://www.ccsf.edu/dam/ccsf/documents/Student_Activities/icc/Club_Advisor_Training.pdf)
-  * email confirmation that packet has been read [see last page for latest details](http://www.ccsf.edu/dam/ccsf/documents/Student_Activities/icc/Club_Advisor_Training.pdf)
-    * To:  icc@mail.ccsf.edu, [Associate Dean of Student Activities]
-    * CC: coders@mail.ccsf.edu
-    * Subject: Completed Returning Club Officer Training for student club CCSF Coders
+  * [review this presentation](https://prezi.com/z-xfmfmbmgpi/inter-club-council-advisor-training)
+  * complete survey found at end of presentation
 5. **After all of the above, a Club Representative must attend an Associated Student Council Meeting**
   * Check with ICC to make sure the above requirements are met **prior** to attending meeting
   * Club Representative may be any member of the club
