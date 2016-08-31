@@ -37,25 +37,16 @@ a.k.a. Getting Officially Recognized by Student Activities
       * enrolled in a minimum of 6 units and maintain a 2.0 GPA throughout the semester     
       * a student may be president or treasurer of only one club
         * which suggested that person can ICC rep of more than one club
-        * we've already confirmed that person can be President & ICC Rep or Treasurer & ICC Rep
-    * If individual has **never** been a club officer for a CCSF club
+        * we've already confirmed that a person can be President & ICC Rep or Treasurer & ICC Rep
       * must attend in-person officer training
-      * contact VP of ICC for dates/times of these trainings icc@mail.ccsf.edu or see www.ccsf.edu/icc
-      * before the in-person training, would be a good idea to read [‘Returning Club Officer Training’](http://www.ccsf.edu/dam/ccsf/documents/Student_Activities/icc/Online_Returning_Club_Officer_Training.pdf)
-    * if individual has been a club officer for any CCSF club
-      * can complete online officer training -- though not a bad idea to go to the in-person training
-      * [read this PDF](http://www.ccsf.edu/dam/ccsf/documents/Student_Activities/icc/Online_Returning_Club_Officer_Training.pdf)  
-      * email confirmation that packet has been read [see last page for latest details](http://www.ccsf.edu/dam/ccsf/documents/Student_Activities/icc/Online_Returning_Club_Officer_Training.pdf)
-        * To:  icc@mail.ccsf.edu, [Associate Dean of Student Activities]
-        * CC: coders@mail.ccsf.edu
-        * Subject: Completed Returning Club Officer Training for student club CCSF Coders
+        * contact VP of ICC for dates/times of these trainings icc@mail.ccsf.edu or see www.ccsf.edu/icc
 4. **Have faculty advisor complete online advisor training**
   * [review this presentation](https://prezi.com/z-xfmfmbmgpi/inter-club-council-advisor-training)
   * complete survey found at end of presentation
 5. **After all of the above, a Club Representative must attend an Associated Student Council Meeting**
   * Check with ICC to make sure the above requirements are met **prior** to attending meeting
   * Club Representative may be any member of the club
-  * AS Council meetings are usually Wednesday's at 2 or 3pm in Student Union 208
+  * AS Council meetings are usually Wednesdays at 3pm in Student Union 208 (see their [website](http://www.ccsf.edu/asc) to confirm)
   * The Club Representative must then present the club’s current mission statement to the AS Council
     * the AS Council will then vote on approval and allocate funds to the club.
 
