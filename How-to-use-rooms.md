@@ -22,6 +22,11 @@
 - Multi-Use Building 
   - **rooms**: MUB 140 (100 people)
   - [http://tinyurl.com/usingMUB140](http://tinyurl.com/usingMUB140)
-
+- Wellness
+  - **rooms**: WELL 103 (100 people)
+  - **how to book**:
+    - call Physical Education Department chair, Dan Hayes, to book room
+  - **A/V access**: 
+    - have never used this room
 
 [_we need to move the content \*out* of a Google doc and \*into* this wiki page_]
