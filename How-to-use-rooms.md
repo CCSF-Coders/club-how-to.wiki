@@ -19,6 +19,7 @@
     - the Outlook appointment confirmation will include the login information for the computer in the room
     - the club is responsible for bringing the necessary adapters to connect to the projector; Media Services does not provide this
     - schedule a separate time with Jill Kersey to test using the A/V equipment
+  - **note**: no food allowed in Rosenberg rooms
 - Multi-Use Building 
   - **rooms**: MUB 140 (100 people)
   - [http://tinyurl.com/usingMUB140](http://tinyurl.com/usingMUB140)
