@@ -2,6 +2,8 @@
 
 This is just a collection of guides with what we've learned from past experience, so that every semester we don't have to figure things out anew.  They are living guides, so keep updating and expanding them.
 
+*Don't add anything that shouldn't be public information (club fund numbers, officers' cellphone numbers, etc).*
+
 #####Guides so far:
 * 'Being Legit' How-Tos:
   * [How to restart the club](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Restart-the-Club) (a.k.a. getting officially recognized by Student Activities)
