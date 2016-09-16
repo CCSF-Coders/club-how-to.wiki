@@ -2,7 +2,7 @@
 
 This is just a collection of guides with what we've learned from past experience, so that every semester we don't have to figure things out anew.  They are living guides, so keep updating and expanding them.
 
-*Don't add anything that shouldn't be public information (club fund numbers, officers' cellphone numbers, etc).*
+*Don't add anything that shouldn't be public info (club fund numbers, officers' cellphone numbers, etc).*
 
 #####Guides so far:
 * 'Being Legit' How-Tos:
