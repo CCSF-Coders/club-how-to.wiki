@@ -31,6 +31,7 @@ This is just a collection of guides with what we've learned from past experience
   * [How to update the website](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-update-website)
   * [How to record talks for YouTube](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-record-talks-for-YouTube)
   * [How to effectively manage Google Group](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-effectively-manage-Google-Group)
+* [Peer organizations](https://github.com/CCSF-Coders/club-how-to/wiki/Peer-organizations) (a.k.a. places to look for ideas)
 
 #####Do NOT include:
 * private information about people (names, phone numbers, emails of club officers/members)
