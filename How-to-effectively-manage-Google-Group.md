@@ -2,7 +2,8 @@ Tips on "How to effectively manage Google Groups:
 
 * When you are elevated to be a Manager of the Google Group:
   * Your email will start to receive the "_**Member requesting to join**_" emails.
-  * You'll be able to _**pin & unpin posts**_ to the top of the Google Group (Action > [Don't] Display at the top)
+  * You'll be able to _**pin & unpin posts**_ to the top of the Google Group 
+    * Action > Display at the top | Don't display at the top
     * Please leave the 3 "evergreen" posts pinned at the top:
       * "Meeting Notes from INDUSTRY ADVISORY PANEL for CS Dept" 
       * "detailed curricula for every CS & CNIT class"
