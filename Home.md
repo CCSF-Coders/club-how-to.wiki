@@ -31,6 +31,7 @@ This is just a collection of guides with what we've learned from past experience
   * [How to update the website](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-update-website)
   * [How to record talks for YouTube](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-record-talks-for-YouTube)
   * [How to effectively manage Google Group](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-effectively-manage-Google-Group)
+  * [How to effectively manage Twitter](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-effectively-manage-Twitter)
   * [How to be notified when this wiki is updated](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-notified-about-GitHub-wiki-updates)
 * [Peer organizations](https://github.com/CCSF-Coders/club-how-to/wiki/Peer-organizations) (a.k.a. places to look for ideas)
 
