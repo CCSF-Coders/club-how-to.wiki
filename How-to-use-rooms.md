@@ -22,7 +22,10 @@
   - **note**: no food allowed in Rosenberg rooms
 - Multi-Use Building 
   - **rooms**: MUB 140 (100 people)
-  - [http://tinyurl.com/usingMUB140](http://tinyurl.com/usingMUB140)
+  - **how to book**:
+    - email Weyland Li at Building & Grounds to find out when MUB 140 is available
+  - **necessary paperwork**:
+    - [http://tinyurl.com/usingMUB140](http://tinyurl.com/usingMUB140)
 - Wellness
   - **rooms**: WELL 103 (100 people)
   - **how to book**:
