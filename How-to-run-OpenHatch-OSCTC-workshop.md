@@ -69,3 +69,43 @@ Show them financials (see past budget spreadsheet in in club Google Drive).
   * posting the flyer
   * sending out faculty emails
   * getting and bringing parking passes for mentors from Craig
+
+---
+**Google Summer of Code + Outreachy**
+
+Students can be encouraged to apply to [Google Summer of Code](https://developers.google.com/open-source/gsoc) + [Outreachy](https://www.gnome.org/outreachy).
+
+Here's a panel discussion about how to be successful applicants + then participants in these programs:
+
+https://vreplay.mozilla.com/replay/showRecordingExternal.html?key=MGhffWijOIA7FLK
+
+00:00:00     &nbsp;&nbsp;&nbsp;&nbsp; Outreach Program for Women presentation by Larissa Shapiro <br/>
+00:09:00     &nbsp;&nbsp;&nbsp;&nbsp; Google Summer of Code presentation by Carol Smith <br/>
+00:21:00     &nbsp;&nbsp;&nbsp;&nbsp; Google Code-in by Carol Smith <br/>
+00:26:20     &nbsp;&nbsp;&nbsp;&nbsp; Panel Begins - Introductions <br/>
+00:33:20     &nbsp;&nbsp;&nbsp;&nbsp; What is your advice for how to choose a project? <br/>
+00:39:30     &nbsp;&nbsp;&nbsp;&nbsp; How did you make your first contribution? <br/>
+00:45:15     &nbsp;&nbsp;&nbsp;&nbsp; As a mentor, what do you like to see when people first contact you? <br/>
+00:49:40     &nbsp;&nbsp;&nbsp;&nbsp; How do you select the participants? <br/>
+00:51:20     &nbsp;&nbsp;&nbsp;&nbsp; How did you structure communication with your mentor? <br/>
+00:59:15     &nbsp;&nbsp;&nbsp;&nbsp; How do you balance contributing to open source with other things you do in your life? <br/>
+01:05:00     &nbsp;&nbsp;&nbsp;&nbsp; How does participating in open source relate to getting jobs? <br/>
+01:09:05     &nbsp;&nbsp;&nbsp;&nbsp; Carol, how did you go from being an administrative assistant to a programs manager? <br/>
+01:12:55     &nbsp;&nbsp;&nbsp;&nbsp; If you just learned to code, how likely is it that you will get to work on code for a project? <br/>
+01:14:30     &nbsp;&nbsp;&nbsp;&nbsp; How many projects or how deep does one need to complete to be a contender for an internship? <br/>
+01:19:15     &nbsp;&nbsp;&nbsp;&nbsp; Are there open source projects that have meetups in SF where people can get started? <br/>
+01:22:45     &nbsp;&nbsp;&nbsp;&nbsp; Do you have to be a college student to participate in GSoC? <br/>
+01:24:00     &nbsp;&nbsp;&nbsp;&nbsp; Do you have to be enrolled in CS to participate in GSoC? <br/>
+01:24:55     &nbsp;&nbsp;&nbsp;&nbsp; Can you participate in OPW remotely? What is the time of year for OPW? <br/>
+01:25:35     &nbsp;&nbsp;&nbsp;&nbsp; How can you get a mentor if you are not planning to apply for an internship? <br/>
+01:27:50     &nbsp;&nbsp;&nbsp;&nbsp; How do I find projects for OPW? <br/>
+01:29:00     &nbsp;&nbsp;&nbsp;&nbsp; As a humanities major, how do I find out how I can contribute? <br/>
+01:33:10     &nbsp;&nbsp;&nbsp;&nbsp; Wrap-up <br/>
+
+...this was filmed in 2014, when "Outreachy" was the "Outreach Program for Women" -- it's still the same program, it just has expanded to include other under-represented groups.
+
+Helpful links:
+
+* https://opensource.googleblog.com/2011/03/dos-and-donts-of-google-summer-of-code.html
+* http://www.drdobbs.com/open-source/how-to-contribute-to-open-source-project/231000080
+* http://producingoss.com/en/producingoss.html
