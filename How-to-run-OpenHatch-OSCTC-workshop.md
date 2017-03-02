@@ -92,7 +92,7 @@ https://vreplay.mozilla.com/replay/showRecordingExternal.html?key=MGhffWijOIA7FL
 01:05:00     &nbsp;&nbsp;&nbsp;&nbsp; How does participating in open source relate to getting jobs? <br/>
 01:09:05     &nbsp;&nbsp;&nbsp;&nbsp; Carol, how did you go from being an admin asst to a programs manager? <br/>
 01:12:55     &nbsp;&nbsp;&nbsp;&nbsp; If you just learned to code, how likely is it that you will get to work on code? <br/>
-01:14:30     &nbsp;&nbsp;&nbsp;&nbsp; How many patches does one need to complete to be a contender for an internship? <br/>
+01:14:30     &nbsp;&nbsp;&nbsp;&nbsp; How many patches does one need to complete to be an internship contender? <br/>
 01:19:15     &nbsp;&nbsp;&nbsp;&nbsp; Are there open source projects that have meetups in SF? <br/>
 01:22:45     &nbsp;&nbsp;&nbsp;&nbsp; Do you have to be a college student to participate in GSoC? <br/>
 01:24:00     &nbsp;&nbsp;&nbsp;&nbsp; Do you have to be enrolled in CS to participate in GSoC? <br/>
