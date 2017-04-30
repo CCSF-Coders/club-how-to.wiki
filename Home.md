@@ -4,7 +4,7 @@ This is just a collection of guides with what we've learned from past experience
 
 *Don't add anything that shouldn't be public info (club fund numbers, officers' phone numbers, etc).*
 
-#####Guides so far:
+##### Guides so far:
 * 'Being Legit' How-Tos:
   * [How to restart the club](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Restart-the-Club) (a.k.a. getting officially recognized by Student Activities)
   * [How to spend money](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Spend-Money)
@@ -35,7 +35,7 @@ This is just a collection of guides with what we've learned from past experience
   * [How to be notified when this wiki is updated](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-notified-about-GitHub-wiki-updates)
 * [Peer organizations](https://github.com/CCSF-Coders/club-how-to/wiki/Peer-organizations) (a.k.a. places to look for ideas)
 
-#####Do NOT include:
+##### Do NOT include:
 * private information about people (names, phone numbers, emails of club officers/members)
   * you could include contact info for public figures (i.e. the CS department chair or the contact at Media Services or at Building & Grounds), and their publicly available/published work phone numbers of emails), but not their private details that you happen to know (their cellphone numbers, etc).
 * private information about the club (financial information, username/password combos, etc) 
