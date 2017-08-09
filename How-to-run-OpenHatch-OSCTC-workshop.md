@@ -1,6 +1,9 @@
 **How to run OpenHatch "Open Source Comes to Campus" (OSCTC) workshop**
 
-* Contact [OpenHatch](https://openhatch.org) at hello@openhatch.org and http://discourse.openhatch.org/c/chapters/sf-bay
+Note: the [OpenHatch](https://openhatch.org) organization has disbanded, but the curriculum material is still enough to run a great workshop.  Check out https://github.com/openhatch/open-source-comes-to-campus and http://wiki.openhatch.org/Open_Source_Comes_to_Campus
+
+* Advice:
+  * http://possibly.github.io/2015/06/Hosting-OpenHatchs-Event-at-CCSF (from [@possibly](https://github.com/possibly))
 * Location
   * Reserve the room (MUB 140) following instructions on [How to Use Rooms at CCSF](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-use-rooms) page
     * Ideally, pick a Saturday when classes are already scheduled in MUB -- otherwise, a lot more involved/expensive to gain access to the building (paying janitor comp time salaries, etc)
@@ -32,7 +35,7 @@ Show them financials (see past budget spreadsheet in in club Google Drive).
   * OpenHatch uses BridgeTroll now.
     * Here's the link to our previous event page: https://events.openhatch.org/events/4
 * Curriculum
-  * Coordinate with Asheesh or Shauna on the curriculum. No need to plan too hard on this - they will lead and organize.
+  * http://wiki.openhatch.org/Open_Source_Comes_to_Campus
   * Career Panel
     * follow a “musical chairs” format, where the mentor gets up and goes to speak with a small group of students. Works very well for students who might be intimidated by the larger crowd
 * Notifying students
@@ -57,7 +60,6 @@ Show them financials (see past budget spreadsheet in in club Google Drive).
       * http://tinyurl.com/osctc-guardsman-cal-event
 * Recruit mentors
   * All the mentors we recruited last time can be found on the Bridge Troll listed as volunteers.
-  * Talk with OpenHatch for mentors.
   * NoiseBridge
   * Students who are already experienced coders can be excellent tutors.
 * Post Event
