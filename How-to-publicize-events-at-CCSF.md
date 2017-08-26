@@ -8,6 +8,7 @@
   * https://groups.google.com/forum/#!forum/ccsf-wddc 
   * ...
 * Email all the CS/CNIT/… faculty & ask them to announce to their classes, post in their online forums, etc.
+* Have club members stand up & make announcement in their CS/CNIT classes.
 * Write up notices on the whiteboards in:
   * BATL 413 (definitely here)
   * BATL 451 (lots of CS classes in here)
