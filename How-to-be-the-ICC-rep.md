@@ -1,1 +1,0 @@
-**How to be the Inter-Club Council (ICC) representative**
