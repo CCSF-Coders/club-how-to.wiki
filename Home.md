@@ -7,15 +7,10 @@ This is just a collection of guides with what we've learned from past experience
 ##### Guides so far:
 * 'Being Legit' How-Tos:
   * [How to restart the club](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Restart-the-Club) (a.k.a. getting officially recognized by Student Activities)
-  * [How to spend money](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Spend-Money)
+  * [How to be the club officers](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-the-club-officers)
   * [How to use rooms around campus](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-use-rooms)
   * [How to publicize events](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-publicize-events-at-CCSF)
-  * Officers required by Student Activities:
-    * [How to be the president](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-the-president)
-    * [How to be the treasurer](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-the-treasurer)
-    * [How to be the Inter-Club Council (ICC) representative](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-be-the-ICC-rep)
-  * Additional positions:
-    * ???
+  * [How to spend money](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-Spend-Money)
 * Specific Meetings/Workshops How-Tos:
   * Meetings:
     * [How to run Peer Advising](https://github.com/CCSF-Coders/club-how-to/wiki/How-to-run-Peer-Advising)
