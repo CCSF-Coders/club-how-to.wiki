@@ -40,3 +40,4 @@ Returning club members serve as "advisors" to other students, talking about:
     * the real prerequisites for the classes (what background students should have to be most successful & to get the most out of the class)
 
 * Getting students there: https://github.com/CCSF-Coders/club-how-to/wiki/How-to-publicize-events-at-CCSF
+  * Past flyers:  https://tinyurl.com/flyers-peer-advising
