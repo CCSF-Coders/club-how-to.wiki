@@ -1,4 +1,4 @@
-#How to restart the club every semester
+# How to restart the club every semester 
 a.k.a. Getting Officially Recognized by Student Activities
 
 ### The definitive instructions are on the [ICC website](http://www.ccsf.edu/icc), so remember to double-check that the instructions below are still correct, and to update them if anything has changed.
@@ -50,5 +50,5 @@ a.k.a. Getting Officially Recognized by Student Activities
   * The Club Representative must then present the club’s current mission statement to the AS Council
     * the AS Council will then vote on approval and allocate funds to the club.
 
-###Congrats you are now a club!
+### Congrats you are now a club!
 
